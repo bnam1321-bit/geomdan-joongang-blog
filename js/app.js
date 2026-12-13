@@ -28,7 +28,7 @@ const CLINIC_ARTICLE_CTA = `
       <div class="cta-col">
         <h5>위치 및 주차 안내</h5>
         <ul>
-          <li><strong>주소</strong> : 인천광역시 서구 고산후로 285, 현해타워2 2층, 3층 (불로동)</li>
+          <li><strong>주소</strong> : 인천광역시 검단구 고산후로 285, 현해타워2 2층, 3층 (불로동)</li>
           <li><strong>버스</strong> : 신검단중학교 정류장 바로 뒤 (1, 76, 77, 991번)</li>
           <li><strong>지하철</strong> : 인천 1호선 신검단중앙역 도보 11분</li>
           <li><strong>주차</strong> : 건물 내 지하주차장 완비</li>

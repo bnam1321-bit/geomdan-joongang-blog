@@ -101,7 +101,7 @@ def build_prompt(category, target_date, day_str, existing_titles, topic_hint=Non
                   f"- 주제 힌트: {topic_hint}\n- 아래 기존 제목들과 주제·표현이 겹치지 않게 할 것:\n  " +
                   "\n  ".join(existing_titles[-40:]))
     return f"""
-당신은 인천 서구 불로동 '검단중앙내과의원'의 {author}({role})입니다.
+당신은 인천 검단구 불로동 '검단중앙내과의원'의 {author}({role})입니다.
 환자분들이 검색해서 읽었을 때 'AI가 찍어낸 홍보글'이라는 느낌이 전혀 들지 않고, 실제 동네 내과 원장이 진료 후 직접 차분하게 적어 내려간 현실적인 의학 칼럼을 작성하십시오.
 
 [원내 정보 (반드시 아래 확인된 사실 범위 안에서만 언급할 것)]
