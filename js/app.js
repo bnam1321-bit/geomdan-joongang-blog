@@ -79,6 +79,24 @@ document.addEventListener("DOMContentLoaded", async () => {
   renderArticleGrid();
   setupFilterEvents();
   setupSearchEvents();
+
+  // Open specific post directly if URL has ?post=ID
+  const params = new URLSearchParams(window.location.search);
+  const postId = parseInt(params.get("post"), 10);
+  if (postId && ARTICLES.some(a => a.id === postId)) {
+    openArticle(postId, false);
+  }
+
+  // Handle browser back/forward button
+  window.addEventListener("popstate", () => {
+    const p = new URLSearchParams(window.location.search);
+    const id = parseInt(p.get("post"), 10);
+    if (id && ARTICLES.some(a => a.id === id)) {
+      openArticle(id, false);
+    } else {
+      showArticleList(false);
+    }
+  });
 });
 
 // Dynamically update Featured Card with the latest or ID=1 article
@@ -196,13 +214,19 @@ function renderArticleGrid() {
 }
 
 // Open Single Article Reader View
-window.openArticle = function(id) {
+window.openArticle = function(id, pushHistory = true) {
   const article = ARTICLES.find(a => a.id === id);
   if (!article) return;
 
   const dateFormatted = article.scheduledAt.slice(0, 10).replace(/-/g, '. ') + '.';
 
   if (breadcrumbCat) breadcrumbCat.textContent = article.categoryName;
+  document.title = `${article.title} | 검단중앙내과의원 건강블로그`;
+  if (pushHistory && window.history && window.history.pushState) {
+    const url = new URL(window.location.href);
+    url.searchParams.set("post", article.id);
+    window.history.pushState({ postId: article.id }, "", url.toString());
+  }
 
   const tagsHtml = article.tags.map(t => `<span class="reader-tag">#${t}</span>`).join(" ");
 
@@ -260,9 +284,17 @@ window.openArticle = function(id) {
 };
 
 // Show Article List View
-window.showArticleList = function() {
+window.showArticleList = function(pushHistory = true) {
   articleReaderView.classList.remove("active");
   articleListView.classList.add("active");
+  document.title = "검단중앙내과의원 건강블로그 | 전문의가 전하는 올바른 의학 정보";
+  if (pushHistory && window.history && window.history.pushState) {
+    const url = new URL(window.location.href);
+    if (url.searchParams.has("post")) {
+      url.searchParams.delete("post");
+      window.history.pushState({}, "", url.pathname + url.hash);
+    }
+  }
   document.getElementById("featured").scrollIntoView({ behavior: "smooth" });
 };
 

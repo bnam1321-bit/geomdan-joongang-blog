@@ -85,9 +85,29 @@ def run_publish_engine(force_now=None):
         print(f"   - 제목: {next_post['title']}")
         print(f"   - 담당: {next_post['author']} ({next_post['authorRole']})")
     
-    # Update llms.txt & llms-full.txt with newly published posts
+    # Update llms.txt & sitemap.xml with newly published posts
     update_geo_files(base_dir, published)
+    update_sitemap(base_dir, published, now)
     print("=" * 60)
+
+def update_sitemap(base_dir, published, now):
+    site_url = "https://joongangmed.co.kr"
+    sitemap_file = os.path.join(base_dir, "sitemap.xml")
+    today_str = now.strftime("%Y-%m-%d")
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        f'  <url><loc>{site_url}/</loc><lastmod>{today_str}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>',
+    ]
+    for p in published:
+        lastmod = p.get("scheduledAt", today_str)[:10]
+        lines.append(
+            f'  <url><loc>{site_url}/?post={p["id"]}</loc><lastmod>{lastmod}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>'
+        )
+    lines.append('</urlset>')
+    with open(sitemap_file, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+    print(f"🗺️  sitemap.xml 자동 갱신 완료 (총 {len(published) + 1}개 URL)")
 
 def update_geo_files(base_dir, published):
     llms_file = os.path.join(base_dir, "llms.txt")
