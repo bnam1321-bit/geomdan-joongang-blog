@@ -1,5 +1,24 @@
+# Allow all search engines and AI search crawlers (GEO)
 User-agent: *
 Allow: /
 Disallow: /_private/
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
 
 Sitemap: https://joongangmed.co.kr/sitemap.xml

@@ -75,28 +75,18 @@ document.addEventListener("DOMContentLoaded", async () => {
     // Keep fallback if fetch fails
   }
 
+  // Legacy ?post=ID URL redirects cleanly to static GEO page /posts/ID
+  const params = new URLSearchParams(window.location.search);
+  const postId = parseInt(params.get("post"), 10);
+  if (postId && ARTICLES.some(a => a.id === postId)) {
+    window.location.replace(`/posts/${postId}`);
+    return;
+  }
+
   renderFeaturedArticle();
   renderArticleGrid();
   setupFilterEvents();
   setupSearchEvents();
-
-  // Open specific post directly if URL has ?post=ID
-  const params = new URLSearchParams(window.location.search);
-  const postId = parseInt(params.get("post"), 10);
-  if (postId && ARTICLES.some(a => a.id === postId)) {
-    openArticle(postId, false);
-  }
-
-  // Handle browser back/forward button
-  window.addEventListener("popstate", () => {
-    const p = new URLSearchParams(window.location.search);
-    const id = parseInt(p.get("post"), 10);
-    if (id && ARTICLES.some(a => a.id === id)) {
-      openArticle(id, false);
-    } else {
-      showArticleList(false);
-    }
-  });
 });
 
 // Dynamically update Featured Card with the latest or ID=1 article
@@ -108,7 +98,11 @@ function renderFeaturedArticle() {
 
   const dateFormatted = featured.scheduledAt.slice(0, 10).replace(/-/g, '. ') + '.';
   const numStr = String(featured.id).padStart(2, '0');
-  card.onclick = () => openArticle(featured.id);
+  if (card.tagName === "A") {
+    card.setAttribute("href", `/posts/${featured.id}`);
+  } else {
+    card.onclick = () => { window.location.href = `/posts/${featured.id}`; };
+  }
   card.innerHTML = `
     <div class="featured-img-wrap">
       <div class="text-thumbnail-card ${featured.themeClass} featured-size">
@@ -142,7 +136,7 @@ function renderFeaturedArticle() {
   `;
 }
 
-// Render Article Grid with Clean Editorial Cards
+// Render Article Grid with Real Crawlable Static Links (/posts/{id})
 function renderArticleGrid() {
   const now = new Date();
 
@@ -182,9 +176,9 @@ function renderArticleGrid() {
     const dateFormatted = article.scheduledAt.slice(0, 10).replace(/-/g, '. ') + '.';
     const numStr = String(article.id).padStart(2, '0');
 
-    const card = document.createElement("div");
+    const card = document.createElement("a");
     card.className = "article-card";
-    card.onclick = () => openArticle(article.id);
+    card.href = `/posts/${article.id}`;
 
     card.innerHTML = `
       <div class="card-img-wrap">
