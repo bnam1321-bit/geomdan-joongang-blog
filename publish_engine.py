@@ -282,11 +282,11 @@ def render_static_post_html(post, related_posts):
       </a>
 
       <nav class="main-nav">
+        <a href="/sunday" class="nav-link">일요일 진료</a>
+        <a href="/endoscopy" class="nav-link">위·대장내시경</a>
+        <a href="/checkup" class="nav-link">국가건강검진</a>
+        <a href="/doctors" class="nav-link">의료진 소개</a>
         <a href="/#featured" class="nav-link active">건강칼럼</a>
-        <a href="/#aboutHospital" class="nav-link">진료 철학</a>
-        <a href="/#doctorsSection" class="nav-link">전문의 소개</a>
-        <a href="/#scheduleSection" class="nav-link">진료시간</a>
-        <a href="/#locationSection" class="nav-link">오시는 길</a>
       </nav>
 
       <div class="header-actions">
@@ -563,7 +563,11 @@ def update_sitemap(base_dir, published, now):
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-        f'  <url><loc>{SITE_URL}/</loc><lastmod>{today_str}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>',
+        f'  <url><loc>{SITE_URL}/</loc><lastmod>{today_str}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>',
+        f'  <url><loc>{SITE_URL}/sunday</loc><lastmod>{today_str}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>',
+        f'  <url><loc>{SITE_URL}/endoscopy</loc><lastmod>{today_str}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>',
+        f'  <url><loc>{SITE_URL}/checkup</loc><lastmod>{today_str}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>',
+        f'  <url><loc>{SITE_URL}/doctors</loc><lastmod>{today_str}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>',
     ]
     for p in published:
         lastmod = p.get("scheduledAt", today_str)[:10]
@@ -573,7 +577,7 @@ def update_sitemap(base_dir, published, now):
     lines.append('</urlset>')
     with open(sitemap_file, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    print(f"🗺️  sitemap.xml 자동 갱신 완료 (총 {len(published) + 1}개 정적 URL)")
+    print(f"🗺️  sitemap.xml 자동 갱신 완료 (총 {len(published) + 5}개 정적 URL)")
 
 
 if __name__ == "__main__":

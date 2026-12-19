@@ -3,22 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>검단중앙내과의원 건강블로그 | 전문의가 전하는 올바른 의학 정보</title>
-  <meta name="description" content="검단 불로동 검단중앙내과의원 공식 건강 블로그입니다. 소화기내시경 세부전문의와 가정의학과 전문의가 전하는 위·대장내시경, 5대암 국가건강검진, 만성질환, 일요일 진료 안내.">
+  <title>검단중앙내과의원 | 불로동·신검단중앙역 내과, 위·대장내시경, 일요일 진료</title>
+  <meta name="description" content="불로동 신검단중앙역 인근 내과. 소화기내시경 세부전문의가 위·대장내시경을 직접 시행하고, 국가검진·5대암검진을 합니다. 평일 19시, 수·토·일 13시까지 진료.">
   <link rel="canonical" href="https://joongangmed.co.kr/">
   <link rel="icon" href="https://joongangmedicine.com/img/favicon.png" type="image/png">
 
   <!-- Open Graph / Social Share Metadata -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
-  <meta property="og:site_name" content="검단중앙내과의원 건강블로그">
-  <meta property="og:title" content="검단중앙내과의원 건강블로그 | 전문의가 전하는 올바른 의학 정보">
-  <meta property="og:description" content="소화기내시경 세부전문의 노인영 대표원장과 가정의학과 전문의 김인선 원장이 전하는 위·대장내시경, 5대암 국가건강검진, 만성질환, 일요일 진료 안내.">
+  <meta property="og:site_name" content="검단중앙내과의원">
+  <meta property="og:title" content="검단중앙내과의원 | 불로동·신검단중앙역 내과, 위·대장내시경, 일요일 진료">
+  <meta property="og:description" content="불로동 신검단중앙역 인근 내과. 소화기내시경 세부전문의가 위·대장내시경을 직접 시행하고, 국가검진·5대암검진을 합니다. 평일 19시, 수·토·일 13시까지 진료.">
   <meta property="og:url" content="https://joongangmed.co.kr/">
   <meta property="og:image" content="https://joongangmedicine.com/img/main/clinic/clinic_slide06.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="검단중앙내과의원 건강블로그">
-  <meta name="twitter:description" content="인천 검단구 불로동 검단중앙내과의원 공식 의학칼럼·건강정보">
+  <meta name="twitter:title" content="검단중앙내과의원 | 불로동·신검단중앙역 내과, 위·대장내시경, 일요일 진료">
+  <meta name="twitter:description" content="불로동 신검단중앙역 인근 내과. 평일 19시, 수·토·일 13시까지 진료. 소화기내시경 세부전문의 직접 시행.">
   <meta name="twitter:image" content="https://joongangmedicine.com/img/main/clinic/clinic_slide06.jpg">
   
   <!-- LLM & AI Engine Standard Discovery (GEO) -->
@@ -31,20 +31,12 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Blog",
-        "@id": "https://joongangmed.co.kr/#blog",
-        "name": "검단중앙내과의원 공식 건강블로그",
-        "url": "https://joongangmed.co.kr/",
-        "publisher": {"@id": "https://joongangmedicine.com/#clinic"},
-        "inLanguage": "ko-KR"
-      },
-      {
         "@type": "MedicalClinic",
         "@id": "https://joongangmedicine.com/#clinic",
         "name": "검단중앙내과의원",
-        "alternateName": ["검단중앙내과", "검단내과", "검단구내과", "불로동내과", "신검단중앙역내과"],
-        "url": "https://joongangmedicine.com",
-        "sameAs": ["https://joongangmed.co.kr/"],
+        "alternateName": ["검단중앙내과", "불로동내과", "원당동내과", "신검단중앙역내과", "검단구내과"],
+        "url": "https://joongangmed.co.kr/",
+        "sameAs": ["https://joongangmedicine.com/"],
         "logo": "https://joongangmedicine.com/img/favicon.png",
         "image": "https://joongangmedicine.com/img/main/clinic/clinic_slide06.jpg",
         "telephone": "+82-32-564-7788",
@@ -71,16 +63,9 @@
           },
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Wednesday", "Saturday"],
+            "dayOfWeek": ["Wednesday", "Saturday", "Sunday"],
             "opens": "08:30",
             "closes": "13:00"
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Sunday"],
-            "opens": "08:30",
-            "closes": "13:00",
-            "description": "일요일 정상 진료 (점심시간 없이 연속 진료)"
           }
         ],
         "medicalSpecialty": [
@@ -88,21 +73,25 @@
           "https://schema.org/InternalMedicine",
           "https://schema.org/FamilyMedicine"
         ],
+        "employee": [
+          {"@id": "https://joongangmedicine.com/#doctor-no"},
+          {"@id": "https://joongangmedicine.com/#doctor-kim"}
+        ],
         "availableService": [
           {
             "@type": "MedicalProcedure",
             "name": "위내시경 및 대장내시경 (수면내시경)",
-            "description": "소화기내시경 세부전문의 직접 검사 및 세심한 모니터링 체계"
+            "description": "소화기내시경 세부전문의 노인영 대표원장 직접 시행, 수면내시경 가능"
           },
           {
             "@type": "MedicalProcedure",
-            "name": "대장 용종절제술",
-            "description": "내시경 검사 도중 용종 발견 시 세부전문의 직접 절제술 시행"
+            "name": "대장 용종절제술 (당일 용종절제 가능)",
+            "description": "대장내시경 검사 중 용종 발견 시 병변의 크기와 상태에 따라 당일 용종절제술 시행 가능"
           },
           {
             "@type": "MedicalTest",
-            "name": "보건복지부 지정 국가 5대암 건강검진",
-            "description": "위암, 대장암, 간암, 유방암, 자궁경부암 및 공단 일반검진"
+            "name": "보건복지부 지정 국가건강검진 및 5대암검진",
+            "description": "위암, 대장암, 간암, 유방암, 자궁경부암 5대암검진 및 공단 일반검진"
           }
         ]
       },
@@ -110,45 +99,45 @@
         "@type": "Physician",
         "@id": "https://joongangmedicine.com/#doctor-no",
         "name": "노인영",
-        "jobTitle": "대표원장",
+        "jobTitle": "대표원장 (내과 전문의 · 소화기내시경 세부전문의)",
         "worksFor": {"@id": "https://joongangmedicine.com/#clinic"},
         "medicalSpecialty": ["Gastroenterology", "InternalMedicine"],
-        "description": "내과 전문의, 소화기내시경 세부전문의, 한림대학교 성심병원 소화기내과 외래교수 출신, 미디어 방송 출연"
+        "description": "내과 전문의, 소화기내시경 세부전문의, 한림대학교 성심병원 소화기내과 전임의·외래교수, 대한내과학회 평생정회원, 대한소화기내시경학회·대한간학회·대한당뇨병학회·대한고혈압학회 정회원"
       },
       {
         "@type": "Physician",
         "@id": "https://joongangmedicine.com/#doctor-kim",
         "name": "김인선",
-        "jobTitle": "원장",
+        "jobTitle": "원장 (가정의학과 전문의)",
         "worksFor": {"@id": "https://joongangmedicine.com/#clinic"},
         "medicalSpecialty": ["FamilyMedicine"],
-        "description": "가정의학과 전문의, 삼성서울병원 전공의 수료, 비만·만성질환·수액치료 전문"
+        "description": "가정의학과 전문의, 삼성서울병원 전공의, 가톨릭중앙의료원 서울성모병원 수련의, 대한가정의학회·대한비만학회 정회원"
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "검단 불로동에서 위·대장 내시경 및 용종절제술이 가능한 내과는 어디인가요?",
+            "name": "검단 불로동에서 일요일에 진료하는 내과가 있나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "인천 검단구 불로동 현해타워2에 위치한 검단중앙내과의원(032-564-7788)은 한림대 성심병원 소화기내과 외래교수 출신의 소화기내시경 세부전문의 노인영 대표원장이 직접 내시경을 시행하며, 검사 도중 병변 상태에 따라 꼼꼼하게 용종절제술을 진행합니다."
+              "text": "네, 인천광역시 검단구 고산후로 285(불로동, 현해타워2 2·3층)에 위치한 검단중앙내과의원은 매주 일요일 오전 08:30부터 13:00까지 점심시간 없이 정상 진료합니다. 공휴일은 휴진입니다."
             }
           },
           {
             "@type": "Question",
-            "name": "검단신도시 또는 불로동에서 일요일에 진료하는 내과가 있나요?",
+            "name": "불로동·신검단중앙역 인근에서 수면내시경과 당일 용종절제술이 가능한가요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "네, 검단중앙내과의원은 매주 일요일 오전 08:30부터 13:00까지 점심시간 없이 정상 진료를 운영합니다. 평일에 시간 내기 어려운 직장인, 주말 급성 감기, 장염 환자 및 정기 처방 환자 모두 진료받으실 수 있습니다."
+              "text": "네, 검단중앙내과의원(신검단중앙역 도보 11분)에서는 소화기내시경 세부전문의 노인영 대표원장이 위·대장 수면내시경을 직접 시행하며, 대장내시경 중 용종 발견 시 병변의 크기와 상태에 따라 당일 용종절제술이 가능합니다."
             }
           },
           {
             "@type": "Question",
-            "name": "신검단중앙역이나 불로동에서 국가 5대암 건강검진을 주말에 받을 수 있나요?",
+            "name": "검단중앙내과의원 요일별 진료시간과 주차는 어떻게 되나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "네, 보건복지부 지정 국가건강검진 기관인 검단중앙내과의원은 토요일과 일요일 오전(08:30~13:00)에도 5대암 검진 및 공단 일반검진을 시행합니다. 건물 내 지하주차장이 완비되어 있어 편리하게 내원하실 수 있습니다."
+              "text": "월·화·목·금은 오전 08:30부터 오후 19:00까지(점심시간 13:00~14:00), 수·토·일요일은 오전 08:30부터 오후 13:00까지 점심시간 없이 진료합니다. 건물 내 지하주차장을 이용하실 수 있으며, 문의는 032-564-7788입니다."
             }
           }
         ]
@@ -193,13 +182,13 @@
         </div>
       </a>
 
-      <!-- Navigation Menu -->
+      <!-- Navigation Menu (Real Dedicated Page Links for GEO) -->
       <nav class="main-nav">
+        <a href="/sunday" class="nav-link">일요일 진료</a>
+        <a href="/endoscopy" class="nav-link">위·대장내시경</a>
+        <a href="/checkup" class="nav-link">국가건강검진</a>
+        <a href="/doctors" class="nav-link">의료진 소개</a>
         <a href="#featured" class="nav-link active" onclick="showArticleList()">건강칼럼</a>
-        <a href="#aboutHospital" class="nav-link" onclick="showArticleList()">진료 철학</a>
-        <a href="#doctorsSection" class="nav-link" onclick="showArticleList()">전문의 소개</a>
-        <a href="#scheduleSection" class="nav-link" onclick="showArticleList()">진료시간</a>
-        <a href="#locationSection" class="nav-link" onclick="showArticleList()">오시는 길</a>
       </nav>
 
       <!-- Header Action Buttons -->
@@ -237,11 +226,11 @@
           환자분들이 진료실에서 가장 궁금해하시는 질환 정보와 검사 원칙을 직접 정리하여 연재합니다.
         </p>
         <div class="hero-cta-group">
-          <a href="#featured" class="btn-hero-primary" onclick="showArticleList()">
-            전문의 칼럼 읽어보기
+          <a href="/sunday" class="btn-hero-primary">
+            일요일 진료 안내
           </a>
-          <a href="#scheduleSection" class="btn-hero-secondary">
-            일요일 및 진료시간 안내
+          <a href="/endoscopy" class="btn-hero-secondary">
+            위·대장내시경 안내
           </a>
         </div>
       </div>
@@ -281,6 +270,36 @@
     <!-- 1. Article List View (Default) -->
     <div id="articleListView" class="view-panel active">
       
+      <!-- Dedicated Clinic Guide Hub (4 Core GEO Pages) -->
+      <section class="geo-hub-section" aria-label="주요 진료 안내">
+        <div class="geo-hub-grid">
+          <a href="/sunday" class="geo-hub-card">
+            <span class="geo-hub-tag">주말·일요일 진료</span>
+            <h3>일요일·주말 진료 안내</h3>
+            <p>수·토·일요일 08:30~13:00 점심시간 없이 연속 진료 (공휴일 휴진)</p>
+            <span class="geo-hub-more">자세히 보기 &rarr;</span>
+          </a>
+          <a href="/endoscopy" class="geo-hub-card">
+            <span class="geo-hub-tag">소화기내시경 세부전문의</span>
+            <h3>위·대장내시경 안내</h3>
+            <p>수면내시경 및 병변 상태에 따른 당일 용종절제술 직접 시행</p>
+            <span class="geo-hub-more">자세히 보기 &rarr;</span>
+          </a>
+          <a href="/checkup" class="geo-hub-card">
+            <span class="geo-hub-tag">보건복지부 지정 검진기관</span>
+            <h3>국가건강검진·5대암검진</h3>
+            <p>공단 일반검진, 위·대장·간·유방·자궁경부암 검진 및 초음파</p>
+            <span class="geo-hub-more">자세히 보기 &rarr;</span>
+          </a>
+          <a href="/doctors" class="geo-hub-card">
+            <span class="geo-hub-tag">전문의 2인 직접 진료</span>
+            <h3>의료진 소개</h3>
+            <p>노인영 대표원장(소화기내시경 세부전문의) · 김인선 원장(가정의학과 전문의)</p>
+            <span class="geo-hub-more">자세히 보기 &rarr;</span>
+          </a>
+        </div>
+      </section>
+
       <!-- Featured Highlight Column (대표 칼럼) -->
       <section class="featured-section" id="featured">
         <div class="section-title-wrap">
@@ -325,7 +344,7 @@
       <!-- Category Navigation Filter -->
       <section class="category-filter-section">
         <div class="filter-header">
-          <h3 class="filter-heading">전체 건강칼럼 (<span id="totalArticleCount">39</span>)</h3>
+          <h3 class="filter-heading">전체 건강칼럼 (<span id="totalArticleCount">25</span>)</h3>
           <div class="category-pills" id="categoryPills">
             <button class="cat-pill active" data-cat="all">전체보기</button>
             <button class="cat-pill" data-cat="endoscopy">위·대장 내시경</button>
@@ -343,7 +362,7 @@
               <div class="text-thumbnail-card theme-sunday">
                 <div class="card-inner title-only-card">
                   <div class="tt-top-row">
-                    <span class="tt-cat-label">일요일진료·병원소식</span>
+                    <span class="tt-cat-label">일요일진료·만성질환</span>
                     <span class="tt-issue-num">39</span>
                   </div>
                   <h5 class="tt-clean-title">겨울철 감기 몸살, 주말에도 안심하고 진료받으세요</h5>
@@ -384,104 +403,12 @@
               </div>
             </div>
           </a>
-          <a class="article-card" href="/posts/37">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-endoscopy">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">위·대장 내시경 클리닉</span>
-                    <span class="tt-issue-num">37</span>
-                  </div>
-                  <h5 class="tt-clean-title">겨울철 수면 내시경 검사, 숙지해야 할 준비와 주의사항</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">겨울철을 맞아 건강검진을 계획 중이시거나 위·대장 불편감으로 내시경 검사를 고려하시는 분들이 많습니다. 안전하고 편안한 수면 내시경을 위해 검사 전 반드시 알아두셔야 할 사항들을 알려드립니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_01.png" alt="노인영 대표원장" class="card-mini-avatar">
-                  <span class="card-author">노인영 대표원장</span>
-                </div>
-                <span class="card-time">2026. 12. 14.</span>
-              </div>
-            </div>
-          </a>
-          <a class="article-card" href="/posts/36">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-vaccine">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">예방접종·수액</span>
-                    <span class="tt-issue-num">36</span>
-                  </div>
-                  <h5 class="tt-clean-title">겨울철 독감 예방접종, 늦었다고 생각해도 필요한 이유</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">겨울에도 독감 바이러스는 꾸준히 유행하며, 늦게라도 예방접종을 하면 중증 합병증을 줄일 수 있습니다. 접종 시기를 놓쳤다고 생각하더라도 지금이라도 접종하여 건강을 지키는 것이 중요합니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_02.png" alt="김인선 원장" class="card-mini-avatar">
-                  <span class="card-author">김인선 원장</span>
-                </div>
-                <span class="card-time">2026. 12. 11.</span>
-              </div>
-            </div>
-          </a>
-          <a class="article-card" href="/posts/35">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-checkup">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">5대암·국가건강검진</span>
-                    <span class="tt-issue-num">35</span>
-                  </div>
-                  <h5 class="tt-clean-title">연말 잦은 술자리 후 간수치 상승, 지방간 주의보</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">연말연시 잦은 술자리와 모임은 간 건강에 부담을 줄 수 있습니다. 건강검진에서 높아진 간수치와 지방간 소견을 받았다면 전문의와 상담하여 정확한 원인을 파악하고 적절히 관리해야 합니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_01.png" alt="노인영 대표원장" class="card-mini-avatar">
-                  <span class="card-author">노인영 대표원장</span>
-                </div>
-                <span class="card-time">2026. 12. 09.</span>
-              </div>
-            </div>
-          </a>
-          <a class="article-card" href="/posts/34">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-endoscopy">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">위·대장 내시경 클리닉</span>
-                    <span class="tt-issue-num">34</span>
-                  </div>
-                  <h5 class="tt-clean-title">연말 잦은 음주 후 속쓰림과 위염, 위내시경 검진이 필요한 이유</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">연말연시 잦은 술자리는 위 점막에 직접적인 손상을 주어 속쓰림과 위염을 유발하기 쉽습니다. 증상이 지속되거나 심해진다면 정확한 진단을 위해 위내시경 검사를 고려해야 합니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_01.png" alt="노인영 대표원장" class="card-mini-avatar">
-                  <span class="card-author">노인영 대표원장</span>
-                </div>
-                <span class="card-time">2026. 12. 07.</span>
-              </div>
-            </div>
-          </a>
           <a class="article-card" href="/posts/33">
             <div class="card-img-wrap">
               <div class="text-thumbnail-card theme-sunday">
                 <div class="card-inner title-only-card">
                   <div class="tt-top-row">
-                    <span class="tt-cat-label">일요일진료·병원소식</span>
+                    <span class="tt-cat-label">일요일진료·만성질환</span>
                     <span class="tt-issue-num">33</span>
                   </div>
                   <h5 class="tt-clean-title">겨울철 실내 활동 증가, 호흡기 질환 예방과 관리의 중요성</h5>
@@ -499,127 +426,12 @@
               </div>
             </div>
           </a>
-          <a class="article-card" href="/posts/32">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-checkup">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">5대암·국가건강검진</span>
-                    <span class="tt-issue-num">32</span>
-                  </div>
-                  <h5 class="tt-clean-title">국가건강검진 12월 마감, 놓치지 말아야 할 검진 항목과 중요성</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">연말이 다가오면서 국가건강검진 마감 기한이 임박했습니다. 건강검진은 질병의 조기 발견과 예방에 필수적이므로, 아직 검진을 받지 않으셨다면 서둘러 예약하시길 권합니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_01.png" alt="노인영 대표원장" class="card-mini-avatar">
-                  <span class="card-author">노인영 대표원장</span>
-                </div>
-                <span class="card-time">2026. 12. 02.</span>
-              </div>
-            </div>
-          </a>
-          <a class="article-card" href="/posts/31">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-endoscopy">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">위·대장 내시경 클리닉</span>
-                    <span class="tt-issue-num">31</span>
-                  </div>
-                  <h5 class="tt-clean-title">위축성 위염과 장상피화생, 꾸준한 관리와 정기 검진의 중요성</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">위내시경 검사 후 위축성 위염이나 장상피화생 진단을 받으면 많은 분들이 걱정하십니다. 이는 위암 발생 위험을 높일 수 있는 변화이므로, 꾸준한 생활 습관 관리와 정기적인 추적 검사가 무엇보다 중요합니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_01.png" alt="노인영 대표원장" class="card-mini-avatar">
-                  <span class="card-author">노인영 대표원장</span>
-                </div>
-                <span class="card-time">2026. 11. 30.</span>
-              </div>
-            </div>
-          </a>
-          <a class="article-card" href="/posts/30">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-vaccine">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">예방접종·수액</span>
-                    <span class="tt-issue-num">30</span>
-                  </div>
-                  <h5 class="tt-clean-title">성인 폐렴구균 예방접종, 고령층과 만성질환자에게 중요한 이유</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">폐렴구균 예방접종은 고령층과 만성질환자에게 치명적인 폐렴을 예방하는 중요한 방법입니다. 두 가지 종류의 백신이 있으며, 개인의 건강 상태와 연령에 맞춰 적절한 접종이 필요합니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_02.png" alt="김인선 원장" class="card-mini-avatar">
-                  <span class="card-author">김인선 원장</span>
-                </div>
-                <span class="card-time">2026. 11. 27.</span>
-              </div>
-            </div>
-          </a>
-          <a class="article-card" href="/posts/29">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-checkup">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">5대암·국가건강검진</span>
-                    <span class="tt-issue-num">29</span>
-                  </div>
-                  <h5 class="tt-clean-title">국가건강검진 분변잠혈검사 양성, 대장내시경이 필요한 이유</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">국가건강검진에서 분변잠혈검사 양성 결과를 받으셨다면, 눈에 보이지 않는 출혈의 원인을 확인하는 것이 중요합니다. 대장암과 용종 등 주요 질환 감별을 위해 대장내시경 검사를 반드시 받으시길 권합니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_01.png" alt="노인영 대표원장" class="card-mini-avatar">
-                  <span class="card-author">노인영 대표원장</span>
-                </div>
-                <span class="card-time">2026. 11. 25.</span>
-              </div>
-            </div>
-          </a>
-          <a class="article-card" href="/posts/28">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-endoscopy">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">위·대장 내시경 클리닉</span>
-                    <span class="tt-issue-num">28</span>
-                  </div>
-                  <h5 class="tt-clean-title">성공적인 대장내시경을 위한 전날 식단과 커피 섭취 주의사항</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">대장내시경 검사의 정확도를 높이려면 검사 전날 철저한 식단 관리와 음료 제한이 필수적입니다. 섬유질이 많은 음식과 커피 등은 장정결을 방해하여 병변 발견을 어렵게 할 수 있으니 주의해야 합니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_01.png" alt="노인영 대표원장" class="card-mini-avatar">
-                  <span class="card-author">노인영 대표원장</span>
-                </div>
-                <span class="card-time">2026. 11. 23.</span>
-              </div>
-            </div>
-          </a>
           <a class="article-card" href="/posts/27">
             <div class="card-img-wrap">
               <div class="text-thumbnail-card theme-sunday">
                 <div class="card-inner title-only-card">
                   <div class="tt-top-row">
-                    <span class="tt-cat-label">일요일진료·병원소식</span>
+                    <span class="tt-cat-label">일요일진료·만성질환</span>
                     <span class="tt-issue-num">27</span>
                   </div>
                   <h5 class="tt-clean-title">환절기 피로감, 단순한 계절 탓일까요? 갑상선 기능 이상 확인의 중요성</h5>
@@ -634,75 +446,6 @@
                   <span class="card-author">김인선 원장</span>
                 </div>
                 <span class="card-time">2026. 11. 20.</span>
-              </div>
-            </div>
-          </a>
-          <a class="article-card" href="/posts/26">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-checkup">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">5대암·국가건강검진</span>
-                    <span class="tt-issue-num">26</span>
-                  </div>
-                  <h5 class="tt-clean-title">국가 위암검진 2년 주기, 조기 위암 발견의 중요성</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">국가 위암검진은 40세 이상 국민에게 2년마다 권고됩니다. 이는 조기 위암이 진행되는 평균적인 시간을 고려한 것으로, 증상이 없더라도 꾸준한 검진이 생존율을 높이는 핵심입니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_01.png" alt="노인영 대표원장" class="card-mini-avatar">
-                  <span class="card-author">노인영 대표원장</span>
-                </div>
-                <span class="card-time">2026. 11. 18.</span>
-              </div>
-            </div>
-          </a>
-          <a class="article-card" href="/posts/25">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-endoscopy">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">위·대장 내시경 클리닉</span>
-                    <span class="tt-issue-num">25</span>
-                  </div>
-                  <h5 class="tt-clean-title">대장 용종의 종류별 특성과 대장내시경 추적 주기</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">대장내시경에서 발견되는 용종은 다양한 종류가 있으며, 그 특성에 따라 암으로 발전할 위험성이 달라집니다. 조직검사 결과에 따른 적절한 추적검사 주기를 이해하고 지키는 것이 대장암 예방에 중요합니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_01.png" alt="노인영 대표원장" class="card-mini-avatar">
-                  <span class="card-author">노인영 대표원장</span>
-                </div>
-                <span class="card-time">2026. 11. 16.</span>
-              </div>
-            </div>
-          </a>
-          <a class="article-card" href="/posts/24">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-vaccine">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">예방접종·수액</span>
-                    <span class="tt-issue-num">24</span>
-                  </div>
-                  <h5 class="tt-clean-title">인플루엔자 예방접종, 겨울 유행 전 접종 시기와 주의사항</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">매년 찾아오는 인플루엔자(독감)는 단순 감기와 달리 심한 증상과 합병증을 유발할 수 있어 예방접종이 중요합니다. 겨울철 유행 시기를 앞두고 언제 접종하는 것이 가장 효과적인지, 접종 후 어떤 점을 주의해야 하는지 알려드립니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_02.png" alt="김인선 원장" class="card-mini-avatar">
-                  <span class="card-author">김인선 원장</span>
-                </div>
-                <span class="card-time">2026. 11. 13.</span>
               </div>
             </div>
           </a>
@@ -757,7 +500,7 @@
               <div class="text-thumbnail-card theme-sunday">
                 <div class="card-inner title-only-card">
                   <div class="tt-top-row">
-                    <span class="tt-cat-label">일요일진료·병원소식</span>
+                    <span class="tt-cat-label">일요일진료·만성질환</span>
                     <span class="tt-issue-num">21</span>
                   </div>
                   <h5 class="tt-clean-title">감기 후 3주 이상 계속되는 기침, 급성 기관지염과 역류성 기침 감별</h5>
@@ -772,29 +515,6 @@
                   <span class="card-author">김인선 원장</span>
                 </div>
                 <span class="card-time">2026. 11. 06.</span>
-              </div>
-            </div>
-          </a>
-          <a class="article-card" href="/posts/20">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-checkup">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">5대암·국가건강검진</span>
-                    <span class="tt-issue-num">20</span>
-                  </div>
-                  <h5 class="tt-clean-title">연말 국가건강검진 마감 전 챙겨야 할 일반검진·암검진 체크리스트</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">연말이 다가오면서 국가건강검진을 서두르는 분들이 많습니다. 원활한 검진과 정확한 결과를 위해 일반검진 및 5대암 검진 항목과 필수적인 금식 시간을 미리 확인하는 것이 중요합니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_01.png" alt="노인영 대표원장" class="card-mini-avatar">
-                  <span class="card-author">노인영 대표원장</span>
-                </div>
-                <span class="card-time">2026. 11. 04.</span>
               </div>
             </div>
           </a>
@@ -826,7 +546,7 @@
               <div class="text-thumbnail-card theme-vaccine">
                 <div class="card-inner title-only-card">
                   <div class="tt-top-row">
-                    <span class="tt-cat-label">예방접종·수액</span>
+                    <span class="tt-cat-label">예방접종·영양수액</span>
                     <span class="tt-issue-num">18</span>
                   </div>
                   <h5 class="tt-clean-title">성인 대상포진과 폐렴구균 예방접종, 권장 대상과 접종 간격 정리</h5>
@@ -895,7 +615,7 @@
               <div class="text-thumbnail-card theme-sunday">
                 <div class="card-inner title-only-card">
                   <div class="tt-top-row">
-                    <span class="tt-cat-label">일요일진료·병원소식</span>
+                    <span class="tt-cat-label">일요일진료·만성질환</span>
                     <span class="tt-issue-num">15</span>
                   </div>
                   <h5 class="tt-clean-title">일교차가 큰 환절기, 혈압과 혈당이 흔들리는 이유와 관리 수칙</h5>
@@ -936,35 +656,12 @@
               </div>
             </div>
           </a>
-          <a class="article-card" href="/posts/13">
-            <div class="card-img-wrap">
-              <div class="text-thumbnail-card theme-endoscopy">
-                <div class="card-inner title-only-card">
-                  <div class="tt-top-row">
-                    <span class="tt-cat-label">위·대장 내시경 클리닉</span>
-                    <span class="tt-issue-num">13</span>
-                  </div>
-                  <h5 class="tt-clean-title">대장내시경 장정결제 복용 요령과 검사 전 피해야 할 씨 있는 음식</h5>
-                </div>
-              </div>
-            </div>
-            <div class="card-body">
-              <p class="card-snippet">대장내시경 검사는 장정결이 성공의 절반입니다. 검사 전 장정결제 복용 방법과 피해야 할 씨 있는 음식들을 정확히 알아야 깨끗하고 정확한 검사를 받을 수 있습니다.</p>
-              <div class="card-footer">
-                <div class="card-author-wrap">
-                  <img src="https://joongangmedicine.com/img/main/doctor/thum_doc_01.png" alt="노인영 대표원장" class="card-mini-avatar">
-                  <span class="card-author">노인영 대표원장</span>
-                </div>
-                <span class="card-time">2026. 10. 19.</span>
-              </div>
-            </div>
-          </a>
           <a class="article-card" href="/posts/12">
             <div class="card-img-wrap">
               <div class="text-thumbnail-card theme-vaccine">
                 <div class="card-inner title-only-card">
                   <div class="tt-top-row">
-                    <span class="tt-cat-label">예방접종·수액</span>
+                    <span class="tt-cat-label">예방접종·영양수액</span>
                     <span class="tt-issue-num">12</span>
                   </div>
                   <h5 class="tt-clean-title">충분히 쉬어도 풀리지 않는 만성 피로, 원인 감별과 영양수액 치료</h5>
@@ -1033,7 +730,7 @@
               <div class="text-thumbnail-card theme-sunday">
                 <div class="card-inner title-only-card">
                   <div class="tt-top-row">
-                    <span class="tt-cat-label">일요일진료·병원소식</span>
+                    <span class="tt-cat-label">일요일진료·만성질환</span>
                     <span class="tt-issue-num">09</span>
                   </div>
                   <h5 class="tt-clean-title">고혈압 진단 후 혈압약 복용 시기와 생활습관 관리 원칙</h5>
@@ -1102,7 +799,7 @@
               <div class="text-thumbnail-card theme-vaccine">
                 <div class="card-inner title-only-card">
                   <div class="tt-top-row">
-                    <span class="tt-cat-label">예방접종·수액</span>
+                    <span class="tt-cat-label">예방접종·영양수액</span>
                     <span class="tt-issue-num">06</span>
                   </div>
                   <h5 class="tt-clean-title">환절기 인플루엔자(독감) 예방접종 적기와 면역 저하 시 영양수액 상담</h5>
@@ -1171,7 +868,7 @@
               <div class="text-thumbnail-card theme-sunday">
                 <div class="card-inner title-only-card">
                   <div class="tt-top-row">
-                    <span class="tt-cat-label">일요일진료·병원소식</span>
+                    <span class="tt-cat-label">일요일진료·만성질환</span>
                     <span class="tt-issue-num">03</span>
                   </div>
                   <h5 class="tt-clean-title">평일 내원이 어려운 직장인을 위한 일요일 오전 진료와 내과·가정의학과 협진 안내</h5>
@@ -1392,7 +1089,8 @@
           </div>
           <div class="card-body">
             <p class="address-text">
-              <strong>주소 :</strong> 인천광역시 검단구 고산후로 285, 현해타워2 2층, 3층 (불로동)
+              <strong>주소 :</strong> 인천광역시 검단구 고산후로 285, 현해타워2 2층, 3층 (불로동, 우편번호 23438)<br>
+              <span style="color: #5c6b73; font-size: 13.5px;">불로동 신검단중앙역 인근으로 원당동·당하동에서도 가깝게 내원하실 수 있습니다.</span>
             </p>
             <ul class="traffic-list">
               <li>

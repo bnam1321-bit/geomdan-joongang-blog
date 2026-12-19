@@ -1541,6 +1541,149 @@ button {
   }
 }
 
+/* 4 Core GEO Guide Cards on Homepage */
+.geo-hub-section {
+  margin-top: 38px;
+}
+
+.geo-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.geo-hub-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 22px 20px;
+  background-color: #ffffff;
+  border: 1px solid var(--border-light);
+  border-top: 3px solid var(--primary-navy);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.2s ease;
+}
+
+.geo-hub-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--primary-blue);
+  box-shadow: var(--shadow-md);
+}
+
+.geo-hub-tag {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--primary-blue);
+}
+
+.geo-hub-card h3 {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.35;
+}
+
+.geo-hub-card p {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.55;
+  word-break: keep-all;
+}
+
+.geo-hub-more {
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary-navy);
+}
+
+/* Dedicated GEO Info Pages (sunday, endoscopy, checkup, doctors) */
+.geo-page-lead {
+  font-size: 17px;
+  line-height: 1.82;
+  color: var(--text-main);
+  background-color: #f6f3ed;
+  border-left: 4px solid var(--primary-navy);
+  padding: 20px 22px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin-bottom: 32px;
+  word-break: keep-all;
+}
+
+.geo-fact-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 16px 0 24px;
+}
+
+.geo-fact-list li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: var(--text-body);
+}
+
+.geo-fact-list li::before {
+  content: "·";
+  position: absolute;
+  left: 4px;
+  font-weight: 900;
+  color: var(--primary-navy);
+}
+
+.geo-faq-section {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border-light);
+}
+
+.geo-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.geo-faq-item {
+  background-color: #faf8f5;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+}
+
+.geo-faq-q {
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  margin-bottom: 8px;
+}
+
+.geo-faq-a {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--text-body);
+  word-break: keep-all;
+}
+
+@media (max-width: 1024px) {
+  .geo-hub-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .geo-hub-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* --------------------------------------------------------------------------
    8. Hospital Philosophy Section
 -------------------------------------------------------------------------- */

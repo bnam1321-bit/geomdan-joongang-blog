@@ -2,8 +2,8 @@ name: Auto Publish Medical Column & Sync GEO Knowledge Base
 
 on:
   schedule:
-    # 매주 월, 수, 금 한국 시간 08:30 정각 실행 (UTC 기준 23:30 일, 화, 목)
-    - cron: '30 23 * * 0,2,4'
+    # 매주 월요일 한국 시간 08:30 정각 실행 (UTC 기준 일요일 23:30) - 중복 없는 핵심 칼럼 주 1회 발행
+    - cron: '30 23 * * 0'
   workflow_dispatch: # GitHub 웹 콘솔에서 수동 즉시 실행 가능
 
 permissions:
